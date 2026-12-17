@@ -1,0 +1,6 @@
+name = "dubai-connecting-capi"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+PIXEL_ID = "1698756811751154"
