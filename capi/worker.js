@@ -1,5 +1,7 @@
 const ALLOWED = [
   "https://claudiogerente333-bot.github.io",
+  "https://dubaiconnectinglegal.com",
+  "https://www.dubaiconnectinglegal.com",
   "http://localhost:5500",
   "http://127.0.0.1:5500"
 ];
@@ -80,7 +82,7 @@ export default {
           event_name: "Lead",
           event_time: Math.floor(Date.now() / 1000),
           event_id: String(body.event_id),
-          event_source_url: body.event_source_url || "https://claudiogerente333-bot.github.io/dubai-connecting-legal/",
+          event_source_url: body.event_source_url || "https://dubaiconnectinglegal.com/",
           action_source: "website",
           user_data: userData,
           custom_data: {
